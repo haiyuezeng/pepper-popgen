@@ -1,0 +1,8 @@
+population	ref_cds	ref_pep	ref_genome	ref_gff3
+AG1	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.gff3
+AG2	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.gff3
+AG1-O	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.gff3
+AG2-O	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.gff3
+CH	chinense/Cchi_v2_25NP/Cchi.genome.v2.cds.fa	chinense/Cchi_v2_25NP/Cchi.genome.v2.prot.fa	chinense/Cchi_v2_25NP/Cchi.genome.v2.fa	chinense/Cchi_v2_25NP/Cchi.genome.v2.5.gff3
+FR	frutescens/Cfru_v2_25NP/Cfru_v2.5.CDS.fa	frutescens/Cfru_v2_25NP/Cfru_v2.5.protein.fa	frutescens/Cfru_v2_25NP/Cfru.genome.v2.fa	frutescens/Cfru_v2_25NP/Cfru.genome.v2.5.gff3
+BA	baccatum/Cbac_v2_25NP/Cbac.cds.fa	baccatum/Cbac_v2_25NP/Cbac.protein.fa	baccatum/Cbac_v2_25NP/Cbac.genome.v2.fa	baccatum/Cbac_v2_25NP/Cbac.genome.v2.5.gff3

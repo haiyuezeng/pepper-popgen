@@ -1,0 +1,40 @@
+id	sample	population	genome	edta_cds	braker3_prot
+667A	26ZF02002	AG2-O	667A_AG2-O.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+826A	26ZF02003	AG2-O	826A_AG2-O.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+2208	26ZF02004	AG2-O	2208_AG2-O.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+843A	26ZF02006	AG2-O	843A_AG2-O.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+841A	26ZF02007	AG2-O	841A_AG2-O.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+652A	26ZF02008	AG2-O	652A_AG2-O.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+863A	26ZF02009	AG1-O	863A_AG1-O.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+604A	26ZF02010	AG1-O	604A_AG1-O.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+855A	26ZF02011	AG1-O	855A_AG1-O.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+675A	26ZF02012	AG1-O	675A_AG1-O.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+676A	26ZF02013	AG1-O	676A_AG1-O.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+679A	26ZF02014	AG1-O	679A_AG1-O.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+872A	26ZF02015	AG1	872A_AG1.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+2187	26ZF02016	AG2-O	2187_AG2-O.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+685A	26ZF02017	AG1-O	685A_AG1-O.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+852A	26ZF02018	AG1	852A_AG1.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+839A	26ZF02019	AG1	839A_AG1.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+668A	26ZF02021	AG1	668A_AG1.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+845A	26ZF02022	AG1	845A_AG1.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+2546	26ZF02024	AG1	2546_AG1.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+2173	26ZF02025	AG1	2173_AG1.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+2436	26ZF02026	AG1	2436_AG1.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+2323	26ZF02027	AG2	2323_AG2.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+1983	26ZF02029	rabenii	1983_rabenii.fna		
+2338	26ZF02030	rabenii	2338_rabenii.fna		
+2341	26ZF02031	rabenii	2341_rabenii.fna		
+2339	26ZF02032	rabenii	2339_rabenii.fna		
+1635	26ZF02033	FR	1635_FR.fna	frutescens/Cfru_v2_25NP/Cfru_v2.5.CDS.fa	frutescens/Cfru_v2_25NP/Cfru_v2.5.protein.fa
+2545	26ZF02034	FR	2545_FR.fna	frutescens/Cfru_v2_25NP/Cfru_v2.5.CDS.fa	frutescens/Cfru_v2_25NP/Cfru_v2.5.protein.fa
+2171	26ZF02035	FR	2171_FR.fna	frutescens/Cfru_v2_25NP/Cfru_v2.5.CDS.fa	frutescens/Cfru_v2_25NP/Cfru_v2.5.protein.fa
+2150	26ZF02039	AG2	2150_AG2.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+671A	26ZF02005	AG2-O	671A_AG2-O.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+89A	26ZF02020	AG2-O	89A_AG2-O.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+602A	26ZF02023	AG1	602A_AG1.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+2051	26ZF02028	BA	2051_BA.fna	baccatum/Cbac_v2_25NP/Cbac.cds.fa	baccatum/Cbac_v2_25NP/Cbac.protein.fa
+1958	26ZF02036	CH	1958_CH.fna	chinense/Cchi_v2_25NP/Cchi.genome.v2.cds.fa	chinense/Cchi_v2_25NP/Cchi.genome.v2.prot.fa
+2295	26ZF02037	BA	2295_BA.fna	baccatum/Cbac_v2_25NP/Cbac.cds.fa	baccatum/Cbac_v2_25NP/Cbac.protein.fa
+2270	26ZF02038	AG1	2270_AG1.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa
+1878	26ZF02040	AG2	1878_AG2.fna	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.cds.fa	annuum_var_glabriusculum/Cagp_v2_25NP/Cagp.genome.v2.5.pep.fa

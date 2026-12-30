@@ -1,0 +1,69 @@
+repository_file	original_source(s)	change_type
+02_variant_calling/01_index_reference.sh	ngs/ref_T2T/index.sh	parameterised
+02_variant_calling/02_gtx_wgs_gvcf.sh	ngs_work/generate_vcf/call_gvcf_script/{a..y}*_gtx.sh (25 batch copies)	merged_template
+02_variant_calling/03_gtx_joint_by_chr.sh	ngs_work/generate_vcf/my_gvcf/joint_DH{01..12}.slurm	merged_template
+02_variant_calling/04_merge_chr_vcfs.sh	ngs_work/generate_vcf/joint_vcf/merge.sh	parameterised
+02_variant_calling/05_hard_filter.sh	(not archived)	placeholder
+02_variant_calling/06_gwas_snp_set.sh	ngs_work/GWAS/snp/{01..12}_vcf2plink.slurm; ngs_work/GWAS/snp/merge_12chr.sh; ngs/selection/snp_filter/{01..12}.index.slurm	merged_template (+ bcftools per-chr split added)
+02_variant_calling/07_fourfold_sites.sh	ngs_work/filt/4Dsite/py4D.slurm; ngs_work/filt/4Dsite/4D_extract.slurm	parameterised
+02_variant_calling/filter_vcf_by_4d.py	ngs_work/filt/4Dsite/filter_vcf_by_4d.py	verbatim
+02_variant_calling/08_core_sample_vcf.sh	ngs/treemix/{s,a}-treemix-analysis/*filt_0.9_*.sh; ngs/Dsuite/{s,a}-dsuite-analysis/1step.filt_0.9_*.sh	merged_template
+03_variant_annotation/01_annovar.sh	ngs/snp_indel_annotation/{vcf2input,indel_vcf2input,snp_anno,indel_anno,snp_table_anno}.sh	merged
+04_population_structure/01_4D_phylogeny_fasttree.sh	ngs_work/filt/4Dsite/{convert-vcf2phylip,fasttree}.slurm	merged
+04_population_structure/02_subgroup_iqtree.sh	ngs/ag_phylo/{AG,AG1,AG2}_{extract,iqtree}.sh	merged_template (phylip conversion = TODO)
+04_population_structure/03_pca.sh	ngs_work/filt/4Dsite/PCA/plink_vcf.slurm	parameterised
+04_population_structure/04_admixture.sh	ngs_work/filt/4Dsite/admixture/{plink_admixture.slurm,admixture.sh}	merged
+04_population_structure/05_archetypal_analysis.sh	ngs/archetypal/archetypal-analysis.sh	parameterised
+04_population_structure/06_ibs_distance.sh	ngs/ReMIXTURE/vcf2pcacluster_ibs.slurm; ngs/ReMIXTURE/all_annuum/*_region.slurm; ngs/ReMIXTURE/*/{1step_vcf2_ped_map,2step_ibs}.sh	merged_template
+05_genetic_diversity/01_fst_windows.sh	ngs/fst_genome_wide/{s-level,a-level}/command.test.sh + vcftools_scripts/Fst_*.sh (GWAS VCF, 200kb/20kb)	merged_template
+05_genetic_diversity/02_pi_windows.sh	ngs/fst_genome_wide/a-level/raw_snp/pi/pi_*.sh (200kb/20kb)	merged_template (input VCF: see README)
+05_genetic_diversity/03_tajimaD.sh	ngs/selection/tajimaD/*.ta.sh (20 kb)	merged_template
+05_genetic_diversity/04_ld_decay.sh	ngs/LD/all_sample/new_ld/*_LD.sh; fig.sh	merged_template
+06_demographic_history/smcpp/01_mappability_mask.sh	ngs_work/smc++/mask/{bwa_index,fq2sam,sam_mask,mask_fa,make_mask}.sh; runsmcpp.bash:getgenomemaskfile()	merged
+06_demographic_history/smcpp/02_subsample_and_extract.sh	ngs_work/smc++/{a,s}-smc-analysis/sample_list/vcf_extract_sample{1..20}.sh	merged_template
+06_demographic_history/smcpp/03_run_smcpp.sh	ngs_work/smc++/{a,s}-{1..20}-smc_all.filt.sh	merged_template
+06_demographic_history/smcpp/04_split_divergence.sh	ngs_work/smc++/a-smc-analysis/a-out1/split.slurm	parameterised
+06_demographic_history/smcpp/runsmcpp.bash	ngs_work/smc++/m2-runsmcpp.bash (third-party wrapper, locally modified)	verbatim (+attribution header)
+06_demographic_history/smcpp/sample_extract.py	ngs_work/smc++/a-smc-analysis/sample_list/sample_extract.py	verbatim
+06_demographic_history/smcpp/iterations/	ngs_work/smc++/{a,s}-smc-analysis/sample_list/sample-*-smc_iteration_*.txt	verbatim (realised subsamples)
+06_demographic_history/sfs_fitcoal/01_easysfs.sh	ngs/easySFS_fitcoal/{s,a}-sfs-analysis/*/{vcf_*_extract,*-0.9}.sh	merged_template
+06_demographic_history/sfs_fitcoal/02_fitcoal.sh	ngs/easySFS_fitcoal/fitcoal-s-analysis/*/*-SFS.sh	merged_template
+07_gene_flow/treemix/01_prepare_treemix_input.sh	ngs/treemix/{s,a}-treemix-analysis/{2..5}step_*.sh	merged (change_FID call made explicit)
+07_gene_flow/treemix/02_run_treemix.sh	ngs/treemix/{s,a}-treemix-analysis/6step_treemix.sh	merged_template (+ seed log)
+07_gene_flow/treemix/change_FID.py	ngs/treemix/a-treemix-analysis/change_FID.py	verbatim
+07_gene_flow/dsuite/01_dtrios.sh	ngs/Dsuite/dsuite-claude/{s,a}/run_Dtrios_*.sh	merged_template
+07_gene_flow/dsuite/02_fbranch.sh	(command not logged; reconstructed from ngs/Dsuite/dsuite-claude/*/*_fbranch.txt and dsuite-codex/scripts)	reconstructed
+07_gene_flow/dsuite/03_dinvestigate.sh	ngs/Dsuite/{s,a}-dsuite-analysis/group3_list/create_*-combinations.sh; group3-out/run_dsuite_sta.sh	merged
+07_gene_flow/dsuite/04_plots_and_hotspots.sh	(driver added) for ngs/Dsuite/dsuite-claude/scripts/*	new_driver
+07_gene_flow/dsuite/scripts/bubble_d_f4.R	ngs/Dsuite/dsuite-claude/scripts/bubble_d_f4.R	verbatim
+07_gene_flow/dsuite/scripts/fdM_manhattan.R	ngs/Dsuite/dsuite-claude/scripts/fdM_manhattan.R (= fdM_manhattan_regulatory.R, identical)	verbatim
+07_gene_flow/dsuite/scripts/hotspot_intersect.sh	ngs/Dsuite/dsuite-claude/scripts/hotspot_intersect.sh	bedtools path parameterised
+07_gene_flow/dsuite/regulatory_genes.tsv	ngs/Dsuite/dsuite-claude/regulatory_genes.tsv	verbatim
+08_selective_sweeps/01_xpclr.sh	ngs/0.9selection/XPCLR_*.sh -> xpclr_scripts/xpclr_*_DH*.sh (72 copies)	merged_template
+08_selective_sweeps/02_fst_pi.sh	ngs/0.9selection/fst/Fst_*.sh; pi/pi_*.sh; pi/run_pi.sh	merged_template (pi-ratio join rewritten as hash join, output verified identical)
+08_selective_sweeps/03_top_windows.sh	ngs/0.9selection/xpclr_out/0.05-xpclr.sh; fst/0.05-extract.sh (+ XP-CLR chromosome merge) (+ pi-ratio top 5% reconstructed)	merged; XP-CLR/Fst outputs byte-identical (AG2-AN1, AG2-AN5); pi-ratio window set identical
+08_selective_sweeps/04_cm334_rbh.sh	ngs/0.9selection/annotation/cm334.sh	parameterised
+08_selective_sweeps/scripts/find_rbh_auto.sh	ngs/0.9selection/annotation/find_rbh_auto.sh	verbatim
+08_selective_sweeps/scripts/zscore.py	ngs/0.9selection/fst/zscore.py	verbatim
+09_GWAS/01_grm.sh	ngs_work/GWAS/1step_gen_grm.slurm; 2step_sp_grm.slurm	merged
+09_GWAS/02_fastgwa.sh	ngs_work/GWAS/constant.gwas.slurm; quality.gwas.slurm	merged_template
+09_GWAS/03_plot_tables.sh	ngs_work/GWAS/{constant,quality}/gwas_table.sh; constant/table/Graph_1.sh	merged_template
+09_GWAS/scripts/gwas_cmplot.R	ngs_work/GWAS/constant/table/run_1_gwas.R	generalised (same plot parameters)
+09_GWAS/04_vcf_to_hapmap.sh	ngs/gapit/hapmap/hapmap_trans.slurm	parameterised
+09_GWAS/scripts/convert_vcf_to_hapmap.py	ngs/gapit/hapmap/convert_vcf_to_hapmap.py	verbatim
+10_candidate_loci/01_locus_tree.sh	ngs/gene_phylo/{Fl3.1,Fl10.1,FW1.1}/{extract,convert-vcf2phylip,fasttree}.slurm	merged_template
+01_gene_annotation/01_busco_assembly.sh	pangenome/annotation/0-busco-assembly/scripts/busco_*.slurm	merged_template
+01_gene_annotation/02_edta_te_masking.sh	pangenome/annotation/1-mask-TE/scripts/EDTA-*.slurm	merged_template
+01_gene_annotation/03_rnaseq_hisat2_stringtie.sh	pangenome/annotation/2-rna-seq/run_pipeline.sh	parameterised (logging trimmed)
+01_gene_annotation/04_pasa_transdecoder.sh	pangenome/annotation/3-pasa/scripts/PASA_*.slurm; alignAssembly.config	merged_template
+01_gene_annotation/05_braker3.sh	pangenome/annotation/4-braker3/scripts/braker3_*.slurm (from generate_scripts.py)	merged_template (live-log copier removed)
+01_gene_annotation/06_homology_liftoff_gmap.sh	pangenome/annotation/5-lift/{liftoff,gmap}_scripts/*.slurm (from generate_lift_scripts.py)	merged_template
+01_gene_annotation/07_evm_pasa_update.sh	pangenome/annotation/6-evm/scripts/679A_evm_pipeline.slurm	parameterised
+01_gene_annotation/scripts/*.py	pangenome/annotation/6-evm/py_scripts/{pasa_sync_filter,format_gff_ids,get_longest_pep}.py	verbatim
+01_gene_annotation/config/*	pangenome/annotation/{sample_info.tsv,ref_info.tsv,3-pasa/alignAssembly.config,6-evm/annotCompare.config,6-evm/weights_standard.txt}	paths made relative
+config/populations/all_members/*	ngs/pop_file/pop_group/*.txt	verbatim
+config/populations/core_q0.9/*	ngs/treemix/s-treemix-analysis/s-pop.cov (species); ngs/fst_genome_wide/a-level/*.txt (subgroups)	verbatim
+config/populations/selection_q0.9/*	ngs/0.9selection/0.9sample/*.txt	verbatim
+config/populations/iqtree_wild/*	ngs/ag_phylo/{AG,AG1,AG2}.txt	verbatim
+config/populations/treemix/*	ngs/treemix/{s,a}-treemix-analysis/{*-pop.cov,*-treemix-samples.txt}	verbatim
+config/populations/dsuite/*	ngs/Dsuite/{s,a}-dsuite-analysis/*-dsuit-{pop.tsv,samples.txt}; dsuite-claude/{s,a}/*_tree.nwk	verbatim

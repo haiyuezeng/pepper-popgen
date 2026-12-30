@@ -1,0 +1,5 @@
+array_id	sample_id	genome_fasta	lane_info
+1	679A	<genome_fasta>	<stage>|<R1.fq.gz[,R1_lane2...]>|<R2.fq.gz[,...]>
+2	685A	<genome_fasta>	<stage>|<R1.fq.gz[,R1_lane2...]>|<R2.fq.gz[,...]>
+3	872A	<genome_fasta>	<stage>|<R1.fq.gz[,R1_lane2...]>|<R2.fq.gz[,...]>
+4	2546	<genome_fasta>	<stage>|<R1.fq.gz[,R1_lane2...]>|<R2.fq.gz[,...]>

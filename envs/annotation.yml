@@ -1,0 +1,12 @@
+# Gene-annotation environments (one per tool in the original runs; listed together here).
+# EDTA2.2 : edta=2.2.2, repeatmasker=4.1.7p1, seqtk
+# DeepTE  : python=3.6, tensorflow=1.14.0  + DeepTE (https://github.com/LiLabAtVT/DeepTE) Plants_model
+# rnaseq  : hisat2=2.2.1, samtools, stringtie
+# pasa    : PASApipeline + transdecoder=5.5.0, minimap2=2.24, blast
+# braker3 : BRAKER 3.0.8 (augustus=3.4.0, GeneMark-ETP)
+# liftoff : liftoff=1.6.3, minimap2=2.30
+# evm_env : evidencemodeler=2.1.0
+# agat    : agat=1.6.1
+# busco6  : busco=6.0.0 (lineage solanales_odb12)
+name: annotation-reference-only
+dependencies: []

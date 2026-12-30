@@ -1,0 +1,48 @@
+Trait	QTL	Gene ID	Gene Name
+Fruit length	Fl1.1	CaT2T01g05750	CaERF61
+Fruit length	Fl3.1	CaT2T03g02501	CaTRM25
+Fruit length	Fl10.1	CaT2T10g01009	CaOPF20
+Fruit length	Fl12.1	CaT2T12g02153	CaOPF13
+Fruit diameter	Fd1.1	CaT2T01g04554	CaSPL8
+Fruit diameter	Fd1.1	CaT2T01g04750	CaOPF15
+Fruit diameter	Fd2.1		
+Fruit diameter	Fd3.1	CaT2T03g02501	CaTRM25
+Fruit diameter	Fd8.1		
+Fruit shape index	Fs1.1	CaT2T01g00810	
+Fruit shape index	Fs3.1	CaT2T03g01065	CMYB1R1
+Fruit shape index	Fs3.2	CaT2T03g02501	CaTRM25
+Fruit shoulder type	Fst3.1	CaT2T03g02501	CaTRM25
+Fruit shoulder type	Fst10.1	CaT2T10g01009	CaOPF20
+Fruit shoulder type	Fst11.1		
+Locule number	Ln1.1	CaT2T01g06022	
+Corolla color	Cc10.1	CaT2T10g01818	CaMYB113
+Anther color	Ac7.1		
+Anther color	Ac10.1	CaT2T10g01818	CaMYB113
+Stigma color	Sc10.1	CaT2T10g01818	CaMYB113
+Stigma color	Sc11.1	CaT2T11g02034	CaUFGT6
+Purple leaf	Pf10.1	CaT2T10g01818	CaMYB113
+Purple leaf	Pf11.1	CaT2T11g02034	CaUFGT6
+Purple color fruit	Pcf6.1		
+Purple color fruit	Pcf10.1	CaT2T10g00305	CaGLK2
+Purple color fruit	Pcf10.2	CaT2T10g01818	CaMYB113
+Green fruit  color	Gcf1.1	CaT2T01g00840	CaAPRR
+Green fruit  color	Gcf10.1	CaT2T10g00305	CaGLK2
+Green fruit  color	Gcf10.2	CaT2T10g02152	Plant protein 1589
+Yellow fruit	Yf6.1	CaT2T06g00718	CaCCS
+Brown fruit	Bf1.1	CaT2T01g00465	CaSGR
+Fasciculate	Fas6.1	CaT2T06g00704	
+Fasciculate	Fas11.1	CaT2T11g01904	Homeobox
+Fasciculate	Fas12.1	CaT2T12g02637	CaJOINTLESS
+Fruit orientation	Up5.1	CaT2T05g01681	CaNSP1
+Fruit orientation	Up12.1	CaT2T12g01220	CaBG1
+First flowering node	Ffn1.1	CaT2T01g01566	CaSOC1
+First flowering node	Ffn2.1	CaT2T02g00697	CaPRE6
+First flowering node	Ffn2.2	CaT2T02g03532	CaTOE3
+First flowering node	Ffn3.1	CaT2T03g00881	CaSUMO2
+First flowering node	Ffn4.1	CaT2T04g02895	FRIGIDA-ESSENTIAL 1
+Pungency	Pun1	CaT2T02g02791	AT3
+Pungency	Pun2	CaT2T03g04097	AMT
+Pungency	Pun3/Cap1	CaT2T07g02275	MYB31
+Pungency	Cap2.1	CaT2T02g03783	TCP5
+Pungency	Cap3.1	CaT2T03g00637	AP2
+Pungency	Cap3.2	CaT2T03g00901	TCP13

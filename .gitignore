@@ -1,0 +1,12 @@
+*.vcf
+*.vcf.gz
+*.tbi
+*.bam
+*.bai
+*.fa
+*.fasta
+*.fna
+*.bed
+*.bim
+*.fam
+slurm-*.out

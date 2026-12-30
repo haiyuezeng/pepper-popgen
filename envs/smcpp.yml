@@ -1,0 +1,3 @@
+name: smcpp
+channels: [conda-forge, bioconda]
+dependencies: [python=3.9, smcpp=1.15.5, htslib]

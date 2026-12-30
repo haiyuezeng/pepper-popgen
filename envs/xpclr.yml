@@ -1,0 +1,3 @@
+name: xpclr
+channels: [conda-forge, bioconda]
+dependencies: [python=3.12, xpclr=1.1.2]
