@@ -3,6 +3,7 @@
 Code accompanying the population-genomic analysis of **2,071 resequenced *Capsicum* accessions**
 and the gene annotation of the pan-genome assemblies.
 
+> Repository: https://github.com/haiyuezeng/pepper-popgen  
 > Citation: _to be added after publication_ (journal, DOI)
 
 All variant-based analyses use the *C. annuum* **DH T2T** assembly as reference
@@ -86,7 +87,6 @@ Batch scripts that were originally generated per chromosome, per sample or per p
 * Third-party helper scripts are not redistributed: vcf2phylip.py (E. M. Ortiz), plink2treemix.py
   (TreeMix), seqbility (H. Li), makeMappabilityMask.py (msmc-tools). `06_demographic_history/smcpp/runsmcpp.bash`
   is a locally modified copy of a public SMC++ wrapper (author credited in its header).
-* Steps whose scripts are missing from the archive are listed in `docs/TODO.md` and marked `TODO` in the scripts.
 
 ## License
 
